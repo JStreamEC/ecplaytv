@@ -6,176 +6,16 @@
             "icon": "⚽",
             "leagues": [
                 {
-                    "name": "CONCACAF Campeonato Femenino",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Canadá vs México",
-                            "league": "CONCACAF Campeonato Femenino",
-                            "code": "CONCACAF",
-                            "time": "2026-12-01 17:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 1,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Canadá",
-                            "awayTeam": "México",
-                            "homeLogo": "https://flagcdn.com/w320/ca.png",
-                            "awayLogo": "https://flagcdn.com/w320/mx.png",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "TUDN USA",
-                                    "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Estados Unidos vs Jamaica",
-                            "league": "CONCACAF Campeonato Femenino",
-                            "code": "CONCACAF",
-                            "time": "2026-12-01T20:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 9,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Estados Unidos",
-                            "awayTeam": "Jamaica",
-                            "homeLogo": "https://flagcdn.com/w320/us.png",
-                            "awayLogo": "https://flagcdn.com/w320/jm.png",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "TUDN USA",
-                                    "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
                     "name": "Liga Colombia",
                     "logo": "",
                     "image": "",
                     "background": "",
                     "events": [
                         {
-                            "title": "Atlético Bucaramanga vs Deportivo Cali",
-                            "league": "Liga Colombia",
-                            "code": "COL",
-                            "time": "2026-12-01T18:20:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 2,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Atlético Bucaramanga",
-                            "awayTeam": "Deportivo Cali",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Win Sports +",
-                                    "url": "https://streamxhd1.com/live1.php?stream=winplus",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Win Sports",
-                                    "url": "https://streamxhd1.com/live1.php?stream=winsports",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "América de Cali vs Millonarios",
-                            "league": "Liga Colombia",
-                            "code": "COL",
-                            "time": "2026-12-01T20:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 10,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "América de Cali",
-                            "awayTeam": "Millonarios",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Win Sports +",
-                                    "url": "https://streamxhd1.com/live1.php?stream=winplus",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
                             "title": "Once Caldas vs Independiente Medellín",
                             "league": "Liga Colombia",
                             "code": "COL",
-                            "time": "2026-12-02T18:20:00-05:00",
+                            "time": "2026-12-02 18:20",
                             "timezone": "America/Lima",
                             "agendaOrder": 38,
                             "image": "",
@@ -238,51 +78,6 @@
                                 {
                                     "name": "FOX Deportes USA",
                                     "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "Copa del Caribe",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Portmore United vs Mount Pleasant",
-                            "league": "Copa del Caribe",
-                            "code": "CONCACAF",
-                            "time": "2026-12-01T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 3,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Portmore United",
-                            "awayTeam": "Mount Pleasant",
-                            "homeLogo": "https://upload.wikimedia.org/wikipedia/en/3/36/Portmore_United.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-                            "awayLogo": "https://upload.wikimedia.org/wikipedia/en/1/19/Mount_Pleasant_Football_Academy_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney +",
-                                    "url": "https://streamxhd1.com/live1.php?stream=disney2",
                                     "type": "iframe",
                                     "quality": "",
                                     "active": true,
@@ -457,6 +252,71 @@
                     "background": "",
                     "events": [
                         {
+                            "title": "Barcelona vs Atlético Madrid",
+                            "league": "LaLiga",
+                            "code": "ES",
+                            "time": "2026-12-02 15:30",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 33,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "Barcelona",
+                            "awayTeam": "Atlético Madrid",
+                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports Global",
+                                    "url": "https://streamxhd.click/channel/?id=dsports",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DSports",
+                                    "url": "https://streamxhd1.com/live1.php?stream=dsports",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN Deportes",
+                                    "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN +",
+                                    "url": "https://streamxhd1.com/live1.php?stream=espnplus5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
                             "title": "Real Sociedad vs Real Madrid",
                             "league": "LaLiga",
                             "code": "ES",
@@ -518,71 +378,6 @@
                                 {
                                     "name": "ESPN +",
                                     "url": "https://streamxhd1.com/live1.php?stream=espnplus1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Barcelona vs Atlético Madrid",
-                            "league": "LaLiga",
-                            "code": "ES",
-                            "time": "2026-12-02T15:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 33,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Barcelona",
-                            "awayTeam": "Atlético Madrid",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "DSports Global",
-                                    "url": "https://streamxhd.click/channel/?id=dsports",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSports",
-                                    "url": "https://streamxhd1.com/live1.php?stream=dsports",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN Deportes",
-                                    "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN +",
-                                    "url": "https://streamxhd1.com/live1.php?stream=espnplus5",
                                     "type": "iframe",
                                     "quality": "",
                                     "active": true,
@@ -1944,261 +1739,6 @@
                     "background": "",
                     "events": [
                         {
-                            "title": "Philadelphia 76ers vs Memphis Grizzlies",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 4,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Philadelphia 76ers",
-                            "awayTeam": "Memphis Grizzlies",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 1",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Cleveland Cavaliers vs Indiana Pacers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 5,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Cleveland Cavaliers",
-                            "awayTeam": "Indiana Pacers",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 2",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Miami Heat vs Atlanta Hawks",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T19:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 6,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Miami Heat",
-                            "awayTeam": "Atlanta Hawks",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 3",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Chicago Bulls vs New York Knicks",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 7,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Chicago Bulls",
-                            "awayTeam": "New York Knicks",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Prime Video",
-                                    "url": "https://streamxhd1.com/live1.php?stream=amazon1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "NBA League Pass 4",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba4",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Houston Rockets vs Toronto Raptors",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T20:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 11,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Houston Rockets",
-                            "awayTeam": "Toronto Raptors",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 5",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba5",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Phoenix Suns vs Los Angeles Clippers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T21:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 12,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Phoenix Suns",
-                            "awayTeam": "Los Angeles Clippers",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 6",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba6",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Golden State Warriors vs Utah Jazz",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-01T22:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 13,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Golden State Warriors",
-                            "awayTeam": "Utah Jazz",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/uta.png",
-                            "imageMode": "teams",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 7",
-                                    "url": "https://streamxhd1.com/live1.php?stream=nba7",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                        {
                             "title": "Detroit Pistons vs Memphis Grizzlies",
                             "league": "NBA",
                             "code": "NBA",
@@ -2611,41 +2151,6 @@
                     "background": "",
                     "events": [
                         {
-                            "title": "Boston Bruins vs Colorado Avalanche",
-                            "league": "NHL",
-                            "code": "NHL",
-                            "time": "2026-12-01T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 8,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Boston Bruins",
-                            "awayTeam": "Colorado Avalanche",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
-                            "imageMode": "teams",
-                            "duration": 160,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 3",
-                                    "url": "https://streamxhd1.com/live1.php?stream=espn3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
                             "title": "Utah Mammoth vs Winnipeg Jets",
                             "league": "NHL",
                             "code": "NHL",
@@ -2757,5 +2262,5 @@
             ]
         }
     ],
-    "updated": "2026-12-01 18:24:12"
+    "updated": "2026-12-02 11:53:47"
 }
